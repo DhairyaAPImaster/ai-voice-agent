@@ -1,0 +1,7 @@
+{
+  "name": "Professional AI Voice Concierge",
+  "description": "A high-fidelity AI voice assistant designed for business-customer interactions, using the Gemini Live API for natural, low-latency conversations based on specific business data.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
